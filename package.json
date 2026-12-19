@@ -1,0 +1,19 @@
+{
+  "name": "transatlantic-chauffeur",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "npx cap add android && python3 scripts/patch_android.py && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/splash-screen": "^7.0.0",
+    "@capacitor/status-bar": "^7.0.0",
+    "@capacitor-community/background-geolocation": "^1.2.26"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}

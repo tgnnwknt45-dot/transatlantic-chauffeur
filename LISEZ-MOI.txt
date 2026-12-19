@@ -1,0 +1,24 @@
+TransAtlantic Chauffeur - application Android (Capacitor)
+
+PRINCIPE
+L'application est une coque Android qui ouvre votre administration en ligne (admin.html du site Netlify). Les mises à jour du site apparaissent donc sans refaire l'APK, et la connexion fonctionne comme dans Safari ou Chrome.
+
+AVANT DE COMPILER
+1. Mettre en ligne la dernière version du site sur Netlify (avec les variables ADMIN_USERNAME, ADMIN_PASSWORD, SESSION_SECRET...).
+2. L adresse du site est déjà renseignée dans capacitor.config.json (dancing-malabi-842b7d.netlify.app). La changer si le site change.
+
+COMPILER SANS INSTALLER DE LOGICIEL (GitHub)
+1. Créer un dépôt GitHub privé et y envoyer tout ce dossier.
+2. Onglet Actions > « APK Android » > Run workflow.
+3. À la fin, télécharger l'artefact TransAtlantic-Chauffeur-apk (app-debug.apk).
+4. Copier l'APK sur le téléphone Android, autoriser l'installation d'applications inconnues, l'ouvrir.
+
+COMPILER SUR ORDINATEUR
+Node 20, Java 21, Android Studio : npm install, npm run android, puis ouvrir le dossier android dans Android Studio > Build > Build APK.
+
+LIMITES ACTUELLES
+- Installation : APK de test (signature de débogage), adapté à votre usage personnel. Pas de publication Google Play.
+- GPS écran verrouillé : plugin ajouté (notification « Course en cours »). Après environ 5 minutes en arrière-plan, Android peut ralentir l envoi de la position : à tester.
+- Notifications écran verrouillé : non incluses. Elles demandent un projet Firebase.
+- Icône : boussole dorée du site (icons/). Pour la changer, remplacer les PNG de ce dossier.
+- Non testé : rien n'a pu être compilé ni lancé dans l'environnement de préparation.

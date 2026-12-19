@@ -1,0 +1,26 @@
+{
+  "appId": "fr.transatlantic.chauffeur",
+  "appName": "TransAtlantic Chauffeur",
+  "webDir": "www",
+  "server": {
+    "url": "https://dazzling-monstera-c42e9a.netlify.app/admin.html",
+    "errorPath": "offline.html",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#07090d",
+    "allowMixedContent": false,
+    "useLegacyBridge": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "backgroundColor": "#07090d",
+      "launchShowDuration": 900,
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "backgroundColor": "#07090d",
+      "style": "DARK"
+    }
+  }
+}
